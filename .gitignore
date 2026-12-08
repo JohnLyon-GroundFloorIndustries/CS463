@@ -1,0 +1,4 @@
+# This repo is public. The readable question bank must never be committed here:
+# only the encrypted index.html belongs in the repo.
+CS463_Question_Bank*.html
+*.before-*.html
