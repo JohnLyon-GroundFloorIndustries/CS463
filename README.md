@@ -1,9 +1,17 @@
 # CS 463 Question Bank: encrypted copy
 
-`index.html` is the question bank locked with a passphrase. It is the only file that has to be
-hosted. Open it over https, type the passphrase, and the question bank appears.
+## Open the question bank
 
-Live page: https://johnlyon-groundfloorindustries.github.io/CS463/
+**[johnlyon-groundfloorindustries.github.io/CS463](https://johnlyon-groundfloorindustries.github.io/CS463/)**
+
+Enter the passphrase and the question bank opens in your browser. It works on phone and desktop.
+Quiz progress is saved separately in each browser you use.
+
+## About this repo
+
+`index.html` is the question bank locked with a passphrase. It is the only file that has to be
+hosted. GitHub Pages serves it from the `main` branch, so a push to `main` updates the live page
+within a minute or two.
 
 ## What each file is
 
